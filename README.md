@@ -51,6 +51,14 @@ Tanzania Communications Regulatory Authority (TCRA):
 ## Reporting Period
 June 2025 – March 2026
 
+## Dashboard Previews
+
+### 1. Tanzania Telecom Market Pulse
+![Tanzania Telecom Market Pulse](screenshots/tanzania-telecom-market-pulse.png)
+
+### 2. Telecom Operator Competitive Intelligence
+![Telecom Operator Competitive Intelligence](screenshots/telecom-operator-competitive-intelligence.png)
+
 ## Important Note
 This project compares two reporting-period snapshots. Subscription counts do not represent unique individuals. Operator identities are coded in the public-facing analysis.
 
